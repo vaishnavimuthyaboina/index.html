@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnavi Muthyaboina | Portfolio</title>
+<style>
+:root{--ink:#17251f;--muted:#64736b;--paper:#f5f4ed;--card:#fffefa;--green:#315c49;--lime:#d8e6a7;--line:#dfe3d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{padding:24px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{font-weight:800;letter-spacing:-1px;font-size:20px}.brand span{color:var(--green)}nav{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--muted)}nav a:hover{color:var(--green)}
+.hero{padding:86px 0 76px;display:grid;grid-template-columns:1.4fr .6fr;gap:50px;align-items:center}.eyebrow{color:var(--green);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(44px,7vw,78px);line-height:.98;letter-spacing:-4px;margin:18px 0}.hero h1 em{font-family:Georgia,serif;font-weight:400;color:var(--green)}.intro{max-width:600px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{padding:12px 20px;border-radius:4px;background:var(--green);color:white;font-weight:700;font-size:13px}.btn.alt{background:transparent;color:var(--green);border:1px solid var(--green)}
+.stamp{background:var(--lime);border-radius:48% 52% 45% 55%;aspect-ratio:1;display:grid;place-items:center;transform:rotate(5deg);max-width:260px;margin:auto}.stamp div{font-family:Georgia,serif;font-size:74px;color:var(--green);transform:rotate(-5deg)}.stamp small{display:block;text-align:center;font:700 10px Arial;letter-spacing:2px;margin-top:-24px;color:var(--green)}
+section{padding:64px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px;gap:20px}.section-head h2{font-size:34px;letter-spacing:-1.5px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.about-grid p{margin-top:0;color:var(--muted)}.fact{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}.fact b{font-size:14px}.fact span{color:var(--muted);font-size:14px;text-align:right}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--card);padding:22px;border:1px solid var(--line);min-height:120px}.skill h3{margin:0 0 10px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:13px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:var(--card);border:1px solid var(--line);padding:26px;min-height:190px;position:relative}.project .num{font:italic 14px Georgia;color:var(--green)}.project h3{font-size:22px;letter-spacing:-.5px;margin:14px 0 8px}.project p{color:var(--muted);font-size:14px;margin:0}.tag{display:inline-block;margin-top:18px;background:#edf1e5;color:var(--green);padding:5px 9px;font-size:11px;font-weight:700;border-radius:2px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:var(--green);color:#fff;padding:30px}.panel.light{background:var(--card);color:var(--ink);border:1px solid var(--line)}.panel h3{font-size:21px;margin:10px 0}.panel p,.panel li{font-size:14px;color:inherit;opacity:.82}.panel ul{padding-left:18px}.timeline{border-left:2px solid var(--lime);padding-left:22px}.timeline-item{margin:0 0 24px}.timeline-item b{display:block}.timeline-item small{color:var(--muted)}
+.cert-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cert{padding:16px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.contact{background:var(--lime);padding:40px;border-radius:5px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:34px;line-height:1.1;margin:0 0 8px}.contact p{margin:0;color:#53644f}.contact a{font-weight:800;color:var(--green);display:block;margin:6px 0;overflow-wrap:anywhere}
+footer{padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:700px){.hero,.about-grid,.split{grid-template-columns:1fr}.hero{padding:60px 0}.stamp{max-width:190px}.skills{grid-template-columns:1fr 1fr}.projects,.cert-list{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}nav{gap:12px}.contact{display:block}.contact>div+div{margin-top:22px}.hero h1{letter-spacing:-2px}}
+
+.theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 12px;border-radius:4px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.mini-lab{margin-top:24px;padding:26px;background:var(--lime);display:grid;grid-template-columns:.8fr 1.2fr;gap:24px;align-items:center;border-radius:5px}
+.mini-lab .lab-copy h3{font:400 30px Georgia,serif;color:var(--green);margin:10px 0}
+.mini-lab .lab-copy p{font-size:14px;color:#53644f}
+.todo-demo{background:var(--card);padding:20px;border:1px solid var(--line);border-radius:5px;color:var(--ink)}
+.todo-top{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin-bottom:14px}
+.todo-top span{color:var(--muted);font-size:12px}
+.todo-form{display:flex;gap:8px}
+.todo-form input{min-width:0;flex:1;padding:11px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;border-radius:3px}
+.todo-form button{border:0;background:var(--green);color:white;padding:0 16px;border-radius:3px;font-weight:700;cursor:pointer}
+.todo-items{list-style:none;margin:14px 0 0;padding:0}
+.todo-items li{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}
+.todo-items li span{flex:1;overflow-wrap:anywhere}
+.todo-items li.done span{text-decoration:line-through;color:var(--muted)}
+.todo-items li button{border:0;background:transparent;color:var(--green);cursor:pointer;font-weight:700}
+.empty-state{color:var(--muted);font-style:italic}
+.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.approach-card{padding:24px;background:var(--card);border:1px solid var(--line);min-height:180px}
+.approach-card span{font:italic 14px Georgia,serif;color:var(--green)}
+.approach-card h3{margin:18px 0 8px;font-size:18px}
+.approach-card p{margin:0;color:var(--muted);font-size:13px}
+body.dark{--ink:#edf2eb;--muted:#a8b5aa;--paper:#151d19;--card:#202b24;--green:#a9c9a7;--lime:#344b3b;--line:#35443a}
+body.dark .btn{color:#142019}body.dark .btn.alt{color:var(--green)}
+body.dark .tag{background:#344b3b;color:#e5f0df}
+body.dark .mini-lab .lab-copy h3{color:#e7f0e5}body.dark .mini-lab .lab-copy p{color:#d0ddcf}
+body.dark .todo-form button{color:#142019}
+@media(max-width:700px){.mini-lab{grid-template-columns:1fr}.approach-grid{grid-template-columns:1fr}.theme-toggle{margin-left:auto}header .nav{flex-wrap:wrap}}
+
+
+.guess-game{margin-top:18px;background:var(--card);border:1px solid var(--line);padding:22px;border-radius:5px;color:var(--ink)}
+.guess-game h4{font:400 25px Georgia,serif;color:var(--green);margin:0 0 6px}
+.guess-game p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.guess-controls{display:flex;gap:8px;flex-wrap:wrap}
+.guess-controls input{width:130px;max-width:100%;padding:11px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;border-radius:3px}
+.guess-controls button{border:0;background:var(--green);color:white;padding:10px 15px;border-radius:3px;font-weight:700;cursor:pointer}
+.guess-controls button.secondary{background:transparent;color:var(--green);border:1px solid var(--green)}
+#guessMessage{min-height:24px;margin:12px 0 0;font-weight:700;color:var(--green)}
+body.dark .guess-controls button{color:#142019}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">VM<span>.</span></a><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav><button class="theme-toggle" id="themeToggle" type="button">☾ Dark mode</button></div></header>
+<main class="wrap">
+<div class="hero">
+ <div><div class="eyebrow">B.Tech Data Science · Aspiring Software Developer</div><h1>Hello, I'm<br><em>Vaishnavi.</em></h1><p class="intro">Curious about how things work, excited by what code can create. I’m Vaishnavi — exploring Python, data and web technologies by turning small ideas into practical projects.</p><div class="actions"><a class="btn" href="#projects">Explore my work ↘</a><a class="btn alt" href="#contact">Get in touch</a><a class="btn alt" href="https://github.com/vaishnavimuthyaboina" target="_blank" rel="noopener noreferrer">View my GitHub ↗</a></div></div>
+ <div class="stamp"><div>VM<small>CURIOUS · CREATIVE · LEARNING</small></div></div>
+</div>
+<section id="about"><div class="section-head"><h2>The person behind the code</h2><p>01 / INTRODUCTION</p></div><div class="about-grid"><p>I’m pursuing B.Tech in Data Science at Sumathi Reddy Institute of Technology for Women. I learn best by experimenting: starting with a small idea, writing code, making mistakes, and finding a better way. I’m interested in using technology to solve everyday problems, and this website is where I share the things I build and discover along the way.</p><div><div class="fact"><b>Education</b><span>B.Tech – Data Science</span></div><div class="fact"><b>College</b><span>Sumathi Reddy Institute of Technology for Women</span></div><div class="fact"><b>Based in</b><span>Warangal, Telangana</span></div><div class="fact"><b>Languages</b><span>Telugu · English</span></div></div></div></section>
+<section id="skills"><div class="section-head"><h2>What I’m exploring</h2><p>02 / MY TOOLKIT</p></div><div class="skills">
+<div class="skill"><h3>Programming</h3><p>Python · Basic programming concepts</p></div><div class="skill"><h3>Developer tools</h3><p>VS Code · Git &amp; GitHub (version control)</p></div><div class="skill"><h3>Data tools</h3><p>Jupyter Notebook · Google Colab · Microsoft Excel</p></div>
+</div></section>
+<section id="projects"><div class="section-head"><h2>From ideas to little builds</h2><p>03 / PROJECT PLAYGROUND</p></div><div class="projects">
+<div class="project"><span class="num">PROJECT / 01</span><h3>To-Do List</h3><p>A simple task-management project for organizing everyday activities.</p><span class="tag">Python</span></div>
+<div class="project"><span class="num">PROJECT / 02</span><h3>Password Generator</h3><p>A utility project that generates passwords based on selected requirements.</p><span class="tag">Python</span></div>
+<div class="project"><span class="num">PROJECT / 03</span><h3>Calculator</h3><p>A basic calculator application for carrying out common arithmetic operations.</p><span class="tag">Python</span></div>
+<div class="project"><span class="num">PROJECT / 04</span><h3>AI-based Resume Screening</h3><p>An academic project concept focused on screening resumes and providing feedback to applicants.</p><span class="tag">Academic project</span></div>
+</div>
+<div class="mini-lab">
+  <div class="lab-copy">
+    <span class="eyebrow">A tiny interactive experiment</span>
+    <h3>Try my To-Do List</h3>
+    <p>One of my beginner projects, right here on the page. Add a task, mark it complete, or remove it. A small demo of turning an idea into something usable.</p>
+    <span class="tag">Try it yourself ↗</span>
+  </div>
+  <div class="todo-demo">
+    <div class="todo-top"><b>Today’s little list</b><span id="taskCount">0 tasks</span></div>
+    <form id="todoForm" class="todo-form"><input id="todoInput" type="text" maxlength="70" placeholder="What would you like to do?" aria-label="New task"><button type="submit">Add</button></form>
+    <ul id="todoItems" class="todo-items"><li class="empty-state">Your first task is waiting ✳</li></ul>
+  </div>
+</div>
+<div class="guess-game" aria-labelledby="guessTitle">
+  <span class="eyebrow">A second tiny experiment</span>
+  <h4 id="guessTitle">Can you guess my number?</h4>
+  <p>I’m thinking of a number from 1 to 10. Enter your guess and I’ll tell you whether to go higher or lower.</p>
+  <div class="guess-controls">
+    <input id="guessInput" type="number" min="1" max="10" inputmode="numeric" placeholder="1 to 10" aria-label="Guess a number from 1 to 10">
+    <button id="guessButton" type="button">Check guess</button>
+    <button id="guessReset" class="secondary" type="button">Play again</button>
+  </div>
+  <p id="guessMessage" role="status" aria-live="polite">Make your first guess ✳</p>
+</div>
+</section>
+
+<section id="how-i-work">
+  <div class="section-head"><h2>A little about how I work</h2><p>EXPERIMENT · LEARN · IMPROVE</p></div>
+  <div class="approach-grid">
+    <article class="approach-card"><span>✳ 01</span><h3>Stay curious</h3><p>I like understanding the “why” behind a concept, not just memorising the steps.</p></article>
+    <article class="approach-card"><span>↗ 02</span><h3>Learn by building</h3><p>Small projects help me turn new programming concepts into something I can actually use.</p></article>
+    <article class="approach-card"><span>∞ 03</span><h3>Keep improving</h3><p>When something doesn’t work, I experiment, debug, and try another approach.</p></article>
+  </div>
+</section>
+<section id="journey"><div class="section-head"><h2>How I got here</h2><p>04 / MY JOURNEY</p></div><div class="split">
+<div class="panel"><div class="eyebrow" style="color:#d8e6a7">Internship</div><h3>Python Programming Intern</h3><p><b>CodeSoft</b></p><ul><li>Worked on Python application tasks.</li><li>Practised clean coding habits.</li><li>Strengthened problem-solving through internship projects.</li></ul></div>
+<div class="panel light"><div class="eyebrow">Education</div><div class="timeline"><div class="timeline-item"><b>B.Tech – Data Science</b><small>Sumathi Reddy Institute of Technology for Women · 2024–2028</small></div><div class="timeline-item"><b>Intermediate – Science Stream</b><small>SR Junior College · 2022–2024</small></div><div class="timeline-item"><b>Class X</b><small>NSR International School · 2022</small></div></div></div>
+</div></section>
+<section><div class="section-head"><h2>Curiosity doesn’t stop at class</h2><p>05 / LEARNING MILESTONES</p></div><div class="cert-list"><div class="cert">Deloitte – Data Analytics Job Simulation</div><div class="cert">HackerRank – Problem Solving (Basic)</div><div class="cert">Cisco Networking Academy – Introduction to Network Security</div><div class="cert">Cisco Networking Academy – Connectivity Support</div></div></section>
+<section id="contact"><div class="contact"><div><div class="eyebrow">Have an idea to build together?</div><h2>Let's connect.</h2><p>I’m always happy to connect, exchange ideas, and explore opportunities to learn and build.</p></div><div><a href="mailto:vaishnavimuthyaboina@gmail.com">vaishnavimuthyaboina@gmail.com</a><a href="tel:+917013746981">+91 7013746981</a><a href="https://github.com/vaishnavimuthyaboina" target="_blank" rel="noopener noreferrer" aria-label="Visit Vaishnavi on GitHub">GitHub · github.com/vaishnavimuthyaboina ↗</a><span style="font-size:13px;color:#53644f">Warangal, Telangana, India</span></div></div></section>
+</main>
+<footer class="wrap"><span>© 2026 Vaishnavi Muthyaboina</span><span>Designed with curiosity and care.</span></footer>
+
+<script>
+(function(){
+  const body = document.body;
+  const themeButton = document.getElementById('themeToggle');
+  themeButton.addEventListener('click', function(){
+    body.classList.toggle('dark');
+    const dark = body.classList.contains('dark');
+    themeButton.textContent = dark ? '☀ Light mode' : '☾ Dark mode';
+    themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  });
+
+  const form = document.getElementById('todoForm');
+  const input = document.getElementById('todoInput');
+  const list = document.getElementById('todoItems');
+  const count = document.getElementById('taskCount');
+  let tasks = [];
+  function render(){
+    list.innerHTML = '';
+    if(tasks.length === 0){
+      const empty = document.createElement('li');
+      empty.className = 'empty-state';
+      empty.textContent = 'Your first task is waiting ✳';
+      list.appendChild(empty);
+    }
+    tasks.forEach(function(task, index){
+      const item = document.createElement('li');
+      if(task.done) item.classList.add('done');
+      const check = document.createElement('input');
+      check.type = 'checkbox'; check.checked = task.done;
+      check.setAttribute('aria-label', 'Mark ' + task.text + ' complete');
+      check.addEventListener('change', function(){ tasks[index].done = check.checked; render(); });
+      const label = document.createElement('span'); label.textContent = task.text;
+      const remove = document.createElement('button'); remove.type = 'button'; remove.textContent = 'Remove';
+      remove.addEventListener('click', function(){ tasks.splice(index, 1); render(); });
+      item.append(check, label, remove); list.appendChild(item);
+    });
+    const remaining = tasks.filter(function(task){return !task.done;}).length;
+    count.textContent = tasks.length + (tasks.length === 1 ? ' task' : ' tasks') + ' · ' + remaining + ' left';
+  }
+
+  // Number guessing game: choose a random whole number from 1 to 10.
+  const guessInput = document.getElementById('guessInput');
+  const guessButton = document.getElementById('guessButton');
+  const guessReset = document.getElementById('guessReset');
+  const guessMessage = document.getElementById('guessMessage');
+  let secretNumber = Math.floor(Math.random() * 10) + 1;
+  let guessFinished = false;
+  function checkGuess(){
+    if(guessFinished) return;
+    const guess = Number(guessInput.value);
+    if(!guessInput.value || !Number.isInteger(guess) || guess < 1 || guess > 10){
+      guessMessage.textContent = 'Please enter a whole number from 1 to 10.';
+      return;
+    }
+    if(guess === secretNumber){
+      guessMessage.textContent = 'You got it! 🎉 The number was ' + secretNumber + '.';
+      guessFinished = true;
+    } else if(guess < secretNumber){
+      guessMessage.textContent = 'Try a higher number ↑';
+    } else {
+      guessMessage.textContent = 'Try a lower number ↓';
+    }
+  }
+  guessButton.addEventListener('click', checkGuess);
+  guessInput.addEventListener('keydown', function(event){ if(event.key === 'Enter') checkGuess(); });
+  guessReset.addEventListener('click', function(){
+    secretNumber = Math.floor(Math.random() * 10) + 1;
+    guessFinished = false;
+    guessInput.value = '';
+    guessMessage.textContent = 'New number chosen. Make your guess ✳';
+    guessInput.focus();
+  });
+
+  form.addEventListener('submit', function(event){
+    event.preventDefault();
+    const value = input.value.trim();
+    if(!value) return;
+    tasks.push({text:value, done:false});
+    input.value = ''; render(); input.focus();
+  });
+})();
+</script>
+
+</body></html>
